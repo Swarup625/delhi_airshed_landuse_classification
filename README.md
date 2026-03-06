@@ -98,6 +98,15 @@ Most classification errors occur between:
 
 These classes have similar spectral characteristics in RGB satellite imagery.
 
+### Grid Map
+![Grid Map](outputs/grid_map.png)
+
+### Class Distribution
+![Class Distribution](outputs/class_distribution.png)
+
+### Confusion Matrix
+![Confusion Matrix](outputs/confusion_matrix.png)
+
 ======================================
 
 ### Visualizations
@@ -173,5 +182,5 @@ Future work could incorporate multispectral Sentinel-2 bands and deeper architec
 ### Author
 
 Omm Swarup  
-BS in Data Science Applications – IIT Madras (Hybrid)              (2024 - 2029)
-B Tech in Electronics and Instrumentation Engineering NIT Rourkela (2025 - 2029)
+### BS in Data Science Applications – IIT Madras (Hybrid)              (2024 - 2029)
+### B Tech in Electronics and Instrumentation Engineering NIT Rourkela (2025 - 2029)
