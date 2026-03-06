@@ -1,0 +1,6 @@
+data/
+data/images/
+data/archive.zip
+data/worldcover_bbox_delhi_ncr_2021.tif
+__pycache__/
+*.pyc
